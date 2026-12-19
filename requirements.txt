@@ -1,0 +1,41 @@
+asttokens @ file:///C:/Users/task_179302522122705/croot/asttokens_1793025385453/work
+colorama @ file:///C:/b/abs_a9ozq0l032/croot/colorama_1672387194846/work
+comm @ file:///C:/miniconda3/conda-bld/comm_1763119233835/work
+contourpy==1.3.2
+cycler==0.12.1
+debugpy @ file:///C:/Users/task_cpYjcXeNQEuUD_1/croot/debugpy_1783355743993/work
+decorator @ file:///C:/Users/task_178169135642048/croot/decorator_1781691427800/work
+exceptiongroup @ file:///C:/Users/task_178047840994980/croot/exceptiongroup_1780478501129/work
+executing @ file:///C:/Users/task_179319726613472/croot/executing_1793197415888/work
+fonttools==4.65.0
+ipykernel @ file:///C:/Users/task_S67NtueuRTW9l_0/croot/ipykernel_1785763788073/work
+ipython @ file:///C:/b/abs_8eyhzleyrk/croot/ipython_1734548134403/work
+jedi @ file:///C:/Users/task_179318677622481/croot/jedi_1793186985789/work
+jupyter_client @ file:///C:/Users/task_178885721201410/croot/jupyter_client_1788857924468/work
+jupyter_core @ file:///C:/miniconda3/conda-bld/jupyter_core_1764588347534/work
+kiwisolver==1.5.1
+matplotlib==3.10.9
+matplotlib-inline @ file:///C:/Users/task_179337691596568/croot/matplotlib-inline_1793377000828/work
+nest-asyncio2 @ file:///C:/Users/task_LAKaPwEWScSRW_0/croot/nest-asyncio2_1785322593597/work
+numpy==2.2.6
+packaging==26.3
+pandas==2.3.3
+parso @ file:///C:/Users/task_177867415949181/croot/parso_1778674228605/work
+pillow==12.3.0
+platformdirs==4.12.4
+prompt_toolkit @ file:///C:/Users/task_CdZWNtRnQ92v8_0/croot/prompt-toolkit-split_1785325188240/work
+psutil @ file:///C:/Users/task_179337999054072/croot/psutil_1793380075545/work
+pure_eval @ file:///C:/Users/task_179120773383878/croot/pure_eval_1791208219466/work
+Pygments @ file:///C:/Users/task_179034416073958/croot/pygments_1790344294561/work
+pyparsing==3.3.3
+python-dateutil @ file:///C:/b/abs_3au_koqnbs/croot/python-dateutil_1716495777160/work
+pytz==2026.6
+pywin32 @ file:///C:/Users/task_178231563196222/croot/pywin32_1782315862193/work
+pyzmq @ file:///C:/Users/task_178939057485163/croot/pyzmq_1789390658077/work
+six @ file:///C:/b/abs_149wuyuo1o/croot/six_1744271521515/work
+stack_data @ file:///C:/Users/task_179336599473432/croot/stack_data_1793366296209/work
+tornado==6.5.10
+traitlets @ file:///C:/Users/task_179301273582731/croot/traitlets_1793012815863/work
+typing_extensions @ file:///C:/Users/task_EDsWzFOYRby3O_0/croot/typing_extensions_1784101035613/work
+tzdata==2026.6
+wcwidth @ file:///C:/Users/task_XpvX6A0HTwSki_1/croot/wcwidth_1783584866477/work
